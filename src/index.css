@@ -1,0 +1,110 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand-burgundy: #8F171D;
+  --brand-deep-red: #651217;
+  --brand-red-dark: #3A0B0E;
+
+  --brand-gold: #FFB82E;
+  --brand-gold-bright: #FFC43D;
+  --brand-gold-dark: #D99116;
+
+  --background-primary: #09090B;
+  --background-secondary: #111113;
+  --background-tertiary: #18181B;
+
+  --surface-primary: #151518;
+  --surface-secondary: #1C1C20;
+  --surface-elevated: #242429;
+
+  --text-primary: #FAFAF8;
+  --text-secondary: #B8B8B2;
+  --text-muted: #777773;
+
+  --success: #39C47A;
+  --warning: #FFB82E;
+  --danger: #EF4444;
+  --info: #5EA8FF;
+}
+
+@layer base {
+  body {
+    background-color: var(--background-primary);
+    color: var(--text-primary);
+    font-family: 'Inter', 'Plus Jakarta Sans', sans-serif;
+    @apply antialiased min-h-screen selection:bg-amber-500 selection:text-slate-950;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Plus Jakarta Sans', 'Space Grotesk', sans-serif;
+  }
+}
+
+/* Custom Lion / Burgundy / Gold Utility Classes */
+.bg-brand-dark {
+  background-color: #09090B;
+}
+
+.bg-brand-surface {
+  background-color: #151518;
+}
+
+.bg-brand-surface-hover {
+  background-color: #1C1C20;
+}
+
+.bg-brand-burgundy {
+  background-color: #8F171D;
+}
+
+.bg-brand-deep-red {
+  background-color: #651217;
+}
+
+.bg-brand-gold {
+  background-color: #FFB82E;
+}
+
+.text-brand-gold {
+  color: #FFB82E;
+}
+
+.text-brand-gold-bright {
+  color: #FFC43D;
+}
+
+.border-brand-gold {
+  border-color: rgba(255, 184, 46, 0.4);
+}
+
+.border-brand-burgundy {
+  border-color: rgba(143, 23, 29, 0.4);
+}
+
+.bg-lion-hero-gradient {
+  background: radial-gradient(circle at 75% 20%, rgba(143, 23, 29, 0.45), transparent 60%), #151518;
+}
+
+.bg-gold-glow {
+  box-shadow: 0 0 25px rgba(255, 184, 46, 0.25);
+}
+
+/* Linear-style high contrast scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #09090B;
+}
+::-webkit-scrollbar-thumb {
+  background: #242429;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3A0B0E;
+}
