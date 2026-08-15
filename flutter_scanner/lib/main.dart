@@ -358,16 +358,17 @@ class _ScannerHomeScreenState extends State<ScannerHomeScreen> {
         backgroundColor: const Color(0xFF0F172A),
         title: Row(
           children: [
-            if (_logoUrl != null && _logoUrl!.isNotEmpty && _logoUrl!.startsWith('http'))
-              Container(
-                margin: const EdgeInsets.only(right: 10),
-                width: 32,
-                height: 32,
-                child: ClipRRect(
-                  borderRadius: BorderRadius.circular(6),
-                  child: Image.network(_logoUrl!, fit: BoxFit.cover),
-                ),
+            Container(
+              margin: const EdgeInsets.only(right: 10),
+              width: 32,
+              height: 32,
+              child: ClipRRect(
+                borderRadius: BorderRadius.circular(6),
+                child: (_logoUrl != null && _logoUrl!.isNotEmpty && _logoUrl!.startsWith('http'))
+                    ? Image.network(_logoUrl!, fit: BoxFit.cover)
+                    : Image.asset('assets/logo.png', fit: BoxFit.cover, errorBuilder: (_, __, ___) => const Icon(Icons.security, color: Colors.amberAccent)),
               ),
+            ),
             Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
