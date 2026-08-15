@@ -1,0 +1,28 @@
+# Dependencies
+node_modules
+.pnpm-store
+
+# Production Builds
+dist
+build
+
+# Environment & Local Configuration
+.env
+.env.local
+.env.development.local
+.env.production.local
+.env.test.local
+
+# IDE & System Files
+.DS_Store
+Thumbs.db
+.vscode
+.idea
+*.log
+*.tmp
+
+# Flutter Build Artifacts
+flutter_scanner/build/
+flutter_scanner/.dart_tool/
+flutter_scanner/.packages
+flutter_scanner/pubspec.lock
